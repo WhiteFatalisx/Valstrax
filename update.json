@@ -5,8 +5,7 @@
       "buildCode": 412,
       "publishedAt": "2026-12-24T11:37:55+08:00",
       "changes": [
-        "优化设置布局",
-        "取消放大限制"
+        "新增导入场景照片功能"
       ],
       "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/Valstrax\/releases\/download\/v26.12.24.12\/Valstrax-26.12.24.12.apk",
       "forceUpdate": true,
