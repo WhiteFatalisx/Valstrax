@@ -1,19 +1,18 @@
 {
   "packages": {
     "app.valstrax.box": {
-      "versionName": "26.12.24.3",
-      "buildCode": 403,
-      "publishedAt": "2026-12-24T11:10:21+08:00",
+      "versionName": "26.12.24.4",
+      "buildCode": 404,
+      "publishedAt": "2026-12-24T11:37:55+08:00",
       "changes": [
-        "优化模型切换及退出的原生资源释放，针对 Filament 渲染崩溃。",
-        "修复大模型物理配置元数据读取。",
-        "改进鹭鹰龙火焰材质、发光与动态纹理，并修正三种形态分类。",
-        "优化模型加载条、操作菜单、自定义外观布局及二维调色板。"
+        "鹭鹰龙两套火焰装扮使用原始三维向量风场驱动火片变形，恢复原始局部发光遮罩。",
+        "两套火焰装扮切换使用独立渲染上下文，保留当前动作、视角及姿势。",
+        "优化渲染后端兼容与失败回退，避免异常状态反复加载。"
       ],
-      "downloadUrl": "https://github.com/WhiteFatalisx/Valstrax/releases/download/v26.12.24.3/Valstrax-26.12.24.3.apk",
+      "downloadUrl": "https://github.com/WhiteFatalisx/Valstrax/releases/download/v26.12.24.4/Valstrax-26.12.24.4.apk",
       "forceUpdate": false,
       "autoCheck": true,
-      "updatedAt": "2026-12-24 11:10",
+      "updatedAt": "2026-12-24 11:37",
       "history": [
         {
           "versionName": "26.12.18.4",
@@ -163,9 +162,25 @@
           "autoCheck": true,
           "updatedAt": "2026-12-24 10:38",
           "apkUrl": "https://github.com/WhiteFatalisx/Valstrax/releases/download/v26.12.24.2/Valstrax-26.12.24.2.apk"
+        },
+        {
+          "versionName": "26.12.24.3",
+          "buildCode": 403,
+          "publishedAt": "2026-12-24T11:10:21+08:00",
+          "changes": [
+            "优化模型切换及退出的原生资源释放，针对 Filament 渲染崩溃。",
+            "修复大模型物理配置元数据读取。",
+            "改进鹭鹰龙火焰材质、发光与动态纹理，并修正三种形态分类。",
+            "优化模型加载条、操作菜单、自定义外观布局及二维调色板。"
+          ],
+          "downloadUrl": "https://github.com/WhiteFatalisx/Valstrax/releases/download/v26.12.24.3/Valstrax-26.12.24.3.apk",
+          "forceUpdate": false,
+          "autoCheck": true,
+          "updatedAt": "2026-12-24 11:10",
+          "apkUrl": "https://github.com/WhiteFatalisx/Valstrax/releases/download/v26.12.24.3/Valstrax-26.12.24.3.apk"
         }
       ],
-      "apkUrl": "https://github.com/WhiteFatalisx/Valstrax/releases/download/v26.12.24.3/Valstrax-26.12.24.3.apk"
+      "apkUrl": "https://github.com/WhiteFatalisx/Valstrax/releases/download/v26.12.24.4/Valstrax-26.12.24.4.apk"
     }
   }
 }
