@@ -1,19 +1,19 @@
 {
   "packages": {
     "app.valstrax.box": {
-      "versionName": "26.12.24.2",
-      "buildCode": 402,
-      "publishedAt": "2026-12-24T10:38:26+08:00",
+      "versionName": "26.12.24.3",
+      "buildCode": 403,
+      "publishedAt": "2026-12-24T11:10:21+08:00",
       "changes": [
-        "模型目录按 EM 拆分基本信息和功能配置，按需加载。",
-        "保留旧版目录及缓存兼容。",
-        "软件发布和更新迁移至独立 Valstrax 仓库。",
-        "完善模型接入规范和使用手册。"
+        "优化模型切换及退出的原生资源释放，针对 Filament 渲染崩溃。",
+        "修复大模型物理配置元数据读取。",
+        "改进鹭鹰龙火焰材质、发光与动态纹理，并修正三种形态分类。",
+        "优化模型加载条、操作菜单、自定义外观布局及二维调色板。"
       ],
-      "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/Valstrax\/releases\/download\/v26.12.24.2\/Valstrax-26.12.24.2.apk",
-      "forceUpdate": true,
+      "downloadUrl": "https://github.com/WhiteFatalisx/Valstrax/releases/download/v26.12.24.3/Valstrax-26.12.24.3.apk",
+      "forceUpdate": false,
       "autoCheck": true,
-      "updatedAt": "2026-12-24 10:38",
+      "updatedAt": "2026-12-24 11:10",
       "history": [
         {
           "versionName": "26.12.18.4",
@@ -23,8 +23,8 @@
             "远程配置迁移至 GitHub。",
             "为受支持的 GitHub 资源增加连接回退。"
           ],
-          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.4\/Valstrax-26.12.18.4.apk",
-          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.4\/Valstrax-26.12.18.4.apk",
+          "downloadUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.18.4/Valstrax-26.12.18.4.apk",
+          "apkUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.18.4/Valstrax-26.12.18.4.apk",
           "forceUpdate": false,
           "autoCheck": true
         },
@@ -35,8 +35,8 @@
           "changes": [
             "新增网络设置"
           ],
-          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.5\/Valstrax-26.12.18.5.apk",
-          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.5\/Valstrax-26.12.18.5.apk",
+          "downloadUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.18.5/Valstrax-26.12.18.5.apk",
+          "apkUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.18.5/Valstrax-26.12.18.5.apk",
           "forceUpdate": true,
           "autoCheck": true
         },
@@ -47,8 +47,8 @@
           "changes": [
             "新增小游戏"
           ],
-          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.44\/Valstrax-26.12.18.44.apk",
-          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.44\/Valstrax-26.12.18.44.apk",
+          "downloadUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.18.44/Valstrax-26.12.18.44.apk",
+          "apkUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.18.44/Valstrax-26.12.18.44.apk",
           "forceUpdate": true,
           "autoCheck": true
         },
@@ -60,8 +60,8 @@
             "1.功能区新增功能",
             "2.优化部分设计"
           ],
-          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.21.34\/Valstrax-26.12.21.34.apk",
-          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.21.34\/Valstrax-26.12.21.34.apk",
+          "downloadUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.21.34/Valstrax-26.12.21.34.apk",
+          "apkUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.21.34/Valstrax-26.12.21.34.apk",
           "forceUpdate": false,
           "autoCheck": true
         },
@@ -72,8 +72,8 @@
           "changes": [
             "增加了一部分模型查看的自定义设置"
           ],
-          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.22.10\/Valstrax-26.12.22.10.apk",
-          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.22.10\/Valstrax-26.12.22.10.apk",
+          "downloadUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.22.10/Valstrax-26.12.22.10.apk",
+          "apkUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.22.10/Valstrax-26.12.22.10.apk",
           "forceUpdate": false,
           "autoCheck": true
         },
@@ -84,8 +84,8 @@
           "changes": [
             "无"
           ],
-          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.22.14\/Valstrax-26.12.22.14.apk",
-          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.22.14\/Valstrax-26.12.22.14.apk",
+          "downloadUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.22.14/Valstrax-26.12.22.14.apk",
+          "apkUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.22.14/Valstrax-26.12.22.14.apk",
           "forceUpdate": false,
           "autoCheck": true
         },
@@ -97,8 +97,8 @@
             "修改了模型页界面",
             "新增了变种和特殊形态切换"
           ],
-          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.22.26\/Valstrax-26.12.22.26.apk",
-          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.22.26\/Valstrax-26.12.22.26.apk",
+          "downloadUrl": "https://github.com/WhiteFatalisx/docfeed/releases/download/v26.12.22.26/Valstrax-26.12.22.26.apk",
+          "apkUrl": "https://github.com/WhiteFatalisx/docfeed/releases/download/v26.12.22.26/Valstrax-26.12.22.26.apk",
           "forceUpdate": true,
           "autoCheck": true
         },
@@ -109,8 +109,8 @@
           "changes": [
             "修复溟波龙自发光问题"
           ],
-          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.22.28\/Valstrax-26.12.22.28.apk",
-          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.22.28\/Valstrax-26.12.22.28.apk",
+          "downloadUrl": "https://github.com/WhiteFatalisx/docfeed/releases/download/v26.12.22.28/Valstrax-26.12.22.28.apk",
+          "apkUrl": "https://github.com/WhiteFatalisx/docfeed/releases/download/v26.12.22.28/Valstrax-26.12.22.28.apk",
           "forceUpdate": true,
           "autoCheck": true
         },
@@ -129,8 +129,8 @@
             "修复几个模型 bug",
             "还有更多自行探寻"
           ],
-          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.23.30\/Valstrax-26.12.23.30.apk",
-          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.23.30\/Valstrax-26.12.23.30.apk",
+          "downloadUrl": "https://github.com/WhiteFatalisx/docfeed/releases/download/v26.12.23.30/Valstrax-26.12.23.30.apk",
+          "apkUrl": "https://github.com/WhiteFatalisx/docfeed/releases/download/v26.12.23.30/Valstrax-26.12.23.30.apk",
           "forceUpdate": true,
           "autoCheck": true
         },
@@ -142,14 +142,30 @@
             "优化检索",
             "优化界面逻辑"
           ],
-          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.24.1\/Valstrax-26.12.24.1.apk",
+          "downloadUrl": "https://github.com/WhiteFatalisx/docfeed/releases/download/v26.12.24.1/Valstrax-26.12.24.1.apk",
           "forceUpdate": true,
           "autoCheck": true,
           "updatedAt": "2026-12-24 10:14",
-          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.24.1\/Valstrax-26.12.24.1.apk"
+          "apkUrl": "https://github.com/WhiteFatalisx/docfeed/releases/download/v26.12.24.1/Valstrax-26.12.24.1.apk"
+        },
+        {
+          "versionName": "26.12.24.2",
+          "buildCode": 402,
+          "publishedAt": "2026-12-24T10:38:26+08:00",
+          "changes": [
+            "模型目录按 EM 拆分基本信息和功能配置，按需加载。",
+            "保留旧版目录及缓存兼容。",
+            "软件发布和更新迁移至独立 Valstrax 仓库。",
+            "完善模型接入规范和使用手册。"
+          ],
+          "downloadUrl": "https://github.com/WhiteFatalisx/Valstrax/releases/download/v26.12.24.2/Valstrax-26.12.24.2.apk",
+          "forceUpdate": true,
+          "autoCheck": true,
+          "updatedAt": "2026-12-24 10:38",
+          "apkUrl": "https://github.com/WhiteFatalisx/Valstrax/releases/download/v26.12.24.2/Valstrax-26.12.24.2.apk"
         }
       ],
-      "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/Valstrax\/releases\/download\/v26.12.24.2\/Valstrax-26.12.24.2.apk"
+      "apkUrl": "https://github.com/WhiteFatalisx/Valstrax/releases/download/v26.12.24.3/Valstrax-26.12.24.3.apk"
     }
   }
 }
