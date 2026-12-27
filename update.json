@@ -1,16 +1,17 @@
 {
   "packages": {
     "app.valstrax.box": {
-      "versionName": "26.12.24.12",
-      "buildCode": 412,
+      "versionName": "26.12.27.12",
+      "buildCode": 462,
       "publishedAt": "2026-12-24T11:37:55+08:00",
       "changes": [
-        "新增导入场景照片功能"
+        "全面重制模型预览",
+        "沙盒模式正式上线"
       ],
-      "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/Valstrax\/releases\/download\/v26.12.24.12\/Valstrax-26.12.24.12.apk",
+      "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/Valstrax\/releases\/download\/v26.12.27.12\/Valstrax-26.12.27.12.apk",
       "forceUpdate": true,
       "autoCheck": true,
-      "updatedAt": "2026-12-24 13:00",
+      "updatedAt": "2026-12-27 13:54",
       "history": [
         {
           "versionName": "26.12.18.4",
@@ -190,9 +191,21 @@
           "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/Valstrax\/releases\/download\/v26.12.24.4\/Valstrax-26.12.24.4.apk",
           "forceUpdate": false,
           "autoCheck": true
+        },
+        {
+          "versionName": "26.12.24.12",
+          "buildCode": 412,
+          "updatedAt": "2026-12-24 13:00",
+          "changes": [
+            "新增导入场景照片功能"
+          ],
+          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/Valstrax\/releases\/download\/v26.12.24.12\/Valstrax-26.12.24.12.apk",
+          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/Valstrax\/releases\/download\/v26.12.24.6\/Valstrax-26.12.24.6.apk",
+          "forceUpdate": true,
+          "autoCheck": true
         }
       ],
-      "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/Valstrax\/releases\/download\/v26.12.24.6\/Valstrax-26.12.24.6.apk"
+      "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/Valstrax\/releases\/download\/v26.12.27.12\/Valstrax-26.12.27.12.apk"
     }
   }
 }
